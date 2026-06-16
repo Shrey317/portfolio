@@ -4,6 +4,7 @@ import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { SkillGrid } from "@/components/sections/SkillGrid";
 import { ExperienceTimeline } from "@/components/sections/ExperienceTimeline";
 import { EducationSection } from "@/components/sections/EducationSection";
+import { CertificationsSection } from "@/components/sections/CertificationsSection";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { siteConfig } from "@/lib/data";
 
@@ -20,6 +21,7 @@ export default function HomePage() {
       <SkillGrid />
       <ExperienceTimeline />
       <EducationSection />
+      <CertificationsSection />
       <ContactSection />
     </>
   );

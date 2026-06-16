@@ -5,7 +5,7 @@ import {
   SiJavascript,
   SiPython,
   SiHtml5,
-  SiCss3Alt,
+  SiCss,
   SiReact,
   SiPhp,
   SiNodedotjs,
@@ -31,7 +31,8 @@ type IconComponent = React.ComponentType<{
 
 const ICON_MAP: Record<string, IconComponent> = {
   html5: SiHtml5,
-  css3: SiCss3Alt,
+  Css3: SiCss,
+  SiCss: SiCss,
   javascript: SiJavascript,
   react: SiReact,
   python: SiPython,
